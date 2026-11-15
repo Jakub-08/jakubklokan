@@ -43,13 +43,14 @@
           {% assign base = img | replace: '.jpg', '' |
           replace: '.jpeg', '' |
           replace: '.png', '' %}
+          
+          {% assign avif_files = site.static_files
+            | where_exp: "f", "f.path contains base"
+            | where_exp: "f", "f.path contains '.avif'" %}
 
-          {% assign avif_files =
-          site.static_files | where_exp: "f", "f.path contains base and f.path contains '.avif'" %}
-
-          {% assign webp_files =
-          site.static_files | where_exp: "f", "f.path contains base and f.path contains '.webp'" %}
-
+          {% assign webp_files = site.static_files
+            | where_exp: "f", "f.path contains base"
+            | where_exp: "f", "f.path contains '.webp'" %}
 
           <div class="gallery-card photo">
 
