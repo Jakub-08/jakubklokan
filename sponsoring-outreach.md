@@ -7,7 +7,7 @@ permalink: /sponsoring-outreach
 ---
 
 <section class="section">
-  <div class="container">
+  <div class="container program">
     <h1>Sponsoring Outreach</h1>
 
     <div class="section-divider-1">

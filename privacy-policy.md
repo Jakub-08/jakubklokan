@@ -7,7 +7,7 @@ permalink: /privacy-policy
 ---
 
 <section class="section">
-  <div class="container">
+  <div class="container program">
     <h1>Privacy Policy</h1>
 
     <div class="section-divider-1">
