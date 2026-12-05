@@ -5,7 +5,7 @@ title: "FZ FORZA Norwegian International 2026 | Jakub Klokan"
 
 date: 2026-12-05
 
-image: /blog/images/tournaments/Norwegian-International-2026.jpeg
+image: /blog/images/tournaments/Norwegian-International.jpeg
 
 reading_time: "3 min"
 
