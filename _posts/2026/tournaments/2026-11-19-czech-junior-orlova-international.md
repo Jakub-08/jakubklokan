@@ -35,7 +35,7 @@ Z pohledu výsledků se mi to částečně podařilo, především ve čtyřhře
   </div>
   <div class="article-stat">
     <strong>9.-16.</strong>
-    <span>FINÁLE ČTYŘHRY</span>
+    <span>ČTYŘHRA</span>
   </div>
   <div class="article-stat">
     <strong>17.-32.</strong>
