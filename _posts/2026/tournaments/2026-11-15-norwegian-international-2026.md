@@ -97,3 +97,13 @@ Z Norska si tak odvážím další zkušenost a motivaci pokračovat v práci na
 Návštěva Norska nebyla pouze o badmintonu. Během pobytu jsme měli také čas podívat se do Osla, hlavního města Norska. Byla to příjemná příležitost poznat další část země, projít si město a užít si trochu času mimo sportovní prostředí.
 
 Podobné chvíle jsou jednou z příjemných součástí cestování na mezinárodní turnaje. Kromě sportovních zkušeností tak člověk poznává nová místa, kulturu a potkává nové lidi.
+
+<div class="article-image-block">
+
+  <img src="/blog/images/tournaments/Norwegian-International-2.jpeg" alt="Návštěva Osla">
+
+  <figcaption>
+    Královský palác v Oslu.
+  </figcaption>
+
+</div>
