@@ -17,7 +17,7 @@ tags: [Mezinárodní turnaje, Cestování]
 
 image_position: top
 
-h1: Druhý mezinárodní turnaj mezi dospělými v Norsku
+h1: FZ FORZA Norwegian International 2026
 
 summary: V norském Sandefjordu jsem nastoupil ke svému druhému mezinárodnímu turnaji mezi dospělými. V kvalifikaci dvouhry jsem svedl třísetovou bitvu s dánským soupeřem.
 
