@@ -3,7 +3,7 @@ layout: post_new
 
 title: "FZ FORZA Norwegian International 2026 | Jakub Klokan"
 
-date: 2026-12-05
+date: 2026-11-15
 
 image: /blog/images/tournaments/Norwegian-International.jpeg
 
@@ -15,7 +15,7 @@ description: "Na svém druhém mezinárodním turnaji mezi dospělými jsem v no
 
 tags: [Mezinárodní turnaje, Cestování]
 
-image_position: top
+image_position: bottom
 
 h1: FZ FORZA Norwegian International 2026
 
@@ -34,6 +34,10 @@ Přestože jsem věděl, že mě čeká náročný soupeř, do zápasu jsem vstu
 </div>
 
 <div class="article-stats">
+  <div class="article-stat">
+    <strong>NOR</strong>
+    <span>SANDEFJORD</span>
+  </div>
   <div class="article-stat">
     <strong>2.</strong>
     <span>MEZINÁRODNÍ TURNAJ DOSPĚLÝCH</span>
