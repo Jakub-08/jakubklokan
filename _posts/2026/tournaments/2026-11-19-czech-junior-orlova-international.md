@@ -3,11 +3,11 @@ layout: post_new
 title: "Czech Junior Orlová International 2026 | Jakub Klokan"
 date: 2026-11-19
 
-image: /blog/images/tournaments/Orlova-International.jpeg
+image: /blog/images/tournaments/Czech-Junior-2026.jpeg
 reading_time: "3 min"
 author: "Jakub Klokan"
 description: "Na předposledním juniorském mezinárodním turnaji v Orlové jsem se ve čtyřhře s Davidem Hnaníčkem probojoval do osmifinále. Ve dvouhře jsem po vyrovnaném třísetovém zápase podlehl německému reprezentantovi Jarnu Detersovi."
-tags: [Mezinárodní turnaje, Badminton]
+tags: [Mezinárodní turnaje]
 image_position: bottom
 
 h1: Czech Junior Orlová International 2026
