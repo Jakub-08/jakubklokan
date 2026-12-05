@@ -2,16 +2,16 @@
 layout: post_new
 title: "Czech Junior Orlová International 2026 | Jakub Klokan"
 date: 2026-11-19
+
 image: /blog/images/tournaments/Orlova-International.jpeg
 reading_time: "3 min"
 author: "Jakub Klokan"
-
 description: "Na předposledním juniorském mezinárodním turnaji v Orlové jsem se ve čtyřhře s Davidem Hnaníčkem probojoval do osmifinále. Ve dvouhře jsem po vyrovnaném třísetovém zápase podlehl německému reprezentantovi Jarnu Detersovi."
-tags: [Mezinárodní turnaje]
+tags: [Mezinárodní turnaje, Badminton]
 image_position: bottom
 
 h1: Czech Junior Orlová International 2026
-summary: Předposlední juniorský mezinárodní turnaj sezóny přinesl osmifinále čtyřhry a velmi těsnou porážku ve dvouhře. Především zápas s německým reprezentantem mi ukázal, na čem potřebuji dál pracovat.
+summary: Předposlední juniorský mezinárodní turnaj přinesl osmifinále čtyřhry a velmi těsnou porážku ve dvouhře. Především zápas s německým reprezentantem mi ukázal, na čem potřebuji dál pracovat.
 ---
 
 V polovině listopadu jsem se představil na turnaji **Czech Junior Orlová International 2026**, který se konal v Orlové. Jednalo se o můj předposlední juniorský mezinárodní turnaj, a měl jsem tak další příležitost navázat na výsledky z předchozí sezóny.
@@ -20,9 +20,28 @@ Právě v Orlové se mi minulý rok podařilo dosáhnout jednoho z nejlepších 
 
 Z pohledu výsledků se mi to částečně podařilo, především ve čtyřhře. Ve dvouhře jsem naopak zažil utkání, které mi po sportovní stránce přineslo řadu pozitiv, ale zároveň i pořádnou dávku zklamání.
 
-\<div class="section-divider-article">   \<span>\</span> \</div>
+<div class="section-divider-article">
+  <span></span>
+</div>
 
-\<div class="article-stats">   \<div class="article-stat">     \<strong>CZE\</strong>     \<span>ORLOVÁ\</span>   \</div>   \<div class="article-stat">     \<strong>U19\</strong>     \<span>JUNIORSKÁ KATEGORIE\</span>   \</div>   \<div class="article-stat">     \<strong>1/8\</strong>     \<span>FINÁLE ČTYŘHRY\</span>   \</div>   \<div class="article-stat">     \<strong>3\</strong>     \<span>SETY VE DVOUHŘE\</span>   \</div> \</div>
+<div class="article-stats">
+  <div class="article-stat">
+    <strong>CZE</strong>
+    <span>ORLOVÁ</span>
+  </div>
+  <div class="article-stat">
+    <strong>U19</strong>
+    <span>JUNIORSKÁ KATEGORIE</span>
+  </div>
+  <div class="article-stat">
+    <strong>9.-16.</strong>
+    <span>FINÁLE ČTYŘHRY</span>
+  </div>
+  <div class="article-stat">
+    <strong>17.-32.</strong>
+    <span>DVOUHRA</span>
+  </div>
+</div>
 
 ## Čtyřhra: společná premiéra a osmifinále
 
@@ -44,7 +63,23 @@ O vítězi tak musel rozhodnout třetí set. V jeho průběhu jsem měl dokonce 
 
 Zápas tak skončil mojí těsnou porážkou **21:18, 9:21 a 20:22**.
 
-\<div class="article-timeline">   \<div class="timeline-item">     \<span>1. SET\</span>     \<strong>21:18\</strong>     \<p>Povedený vstup do utkání a zvládnutá koncovka\</p>   \</div>   \<div class="timeline-item">     \<span>2. SET\</span>     \<strong>9:21\</strong>     \<p>Soupeř výrazně zvýšil tempo a převzal iniciativu\</p>   \</div>   \<div class="timeline-item">     \<span>3. SET\</span>     \<strong>20:22\</strong>     \<p>Dvě nevyužité příležitosti k vítězství a těsná porážka\</p>   \</div> \</div>
+<div class="article-timeline">
+  <div class="timeline-item">
+    <span>1. SET</span>
+    <strong>21:18</strong>
+    <p>Povedený vstup do utkání a zvládnutá koncovka</p>
+  </div>
+  <div class="timeline-item">
+    <span>2. SET</span>
+    <strong>9:21</strong>
+    <p>Soupeř výrazně zvýšil tempo a převzal iniciativu</p>
+  </div>
+  <div class="timeline-item">
+    <span>3. SET</span>
+    <strong>20:22</strong>
+    <p>Dvě nevyužité příležitosti k vítězství a těsná porážka</p>
+  </div>
+</div>
 
 ## Co mi turnaj ukázal?
 
