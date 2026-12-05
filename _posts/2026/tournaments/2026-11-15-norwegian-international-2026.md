@@ -43,7 +43,7 @@ Přestože jsem věděl, že mě čeká náročný soupeř, do zápasu jsem vstu
     <span>MEZINÁRODNÍ TURNAJ DOSPĚLÝCH</span>
   </div>
   <div class="article-stat">
-    <strong>3</strong>
+    <strong>1:2</strong>
     <span>ODEHRANÉ SETY</span>
   </div>
   <div class="article-stat">
