@@ -343,6 +343,7 @@
   min-width: 220px;
   max-width: 280px;
   overflow: hidden;
+  background-position: center center;
 }
 
 .blog-article:hover {
