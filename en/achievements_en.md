@@ -33,7 +33,7 @@ scripts:
 
       <a href="https://www.instagram.com/p/Dffijy-RJZd/" target="_blank" rel="noopener noreferrer">Instagram article</a>
       <div class="achievements-card-space-link"></div>
-      <a href="{{ '/2026/11/08/zlaty-hattrick-z-oblastniho-preboru-u19.html' | relative_url }}">Blog article</a>
+      <a href="{{ '/2026/11/23/slovak-junior-2026.html' | relative_url }}">Blog article</a>
     </section>
 
     <section class="achievements-card reveal">
