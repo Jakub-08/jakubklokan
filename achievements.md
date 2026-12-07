@@ -28,7 +28,7 @@ scripts:
       <h2>Slovak Junior U19</h2>
       <p>Vybojoval jsem dvě&nbsp;čtvrtfinále na&nbsp;turnaji evropského okruhu&nbsp;-&nbsp;můj&nbsp;nejlepší výsledek.</p>
 
-      <a href="https://www.instagram.com/p/Dffijy-RJZd/" target="_blank" rel="noopener noreferrer">Článek na Instagramu</a>
+      <a href="https://www.instagram.com/p/DgqNtHdodEy/" target="_blank" rel="noopener noreferrer">Článek na Instagramu</a>
       <div class="achievements-card-space-link"></div>
       <a href="{{ '/2026/11/23/slovak-junior-2026.html' | relative_url }}">Článek na blogu</a>
     </section>

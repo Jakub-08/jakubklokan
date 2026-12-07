@@ -31,7 +31,7 @@ scripts:
       <h2>Slovak Junior U19</h2>
       <p>I reached two&nbsp;quarterfinals at&nbsp;a&nbsp;Badminton Europe Circuit tournament – my&nbsp;best international result.</p>
 
-      <a href="https://www.instagram.com/p/Dffijy-RJZd/" target="_blank" rel="noopener noreferrer">Instagram article</a>
+      <a href="https://www.instagram.com/p/DgqNtHdodEy/" target="_blank" rel="noopener noreferrer">Instagram article</a>
       <div class="achievements-card-space-link"></div>
       <a href="{{ '/2026/11/23/slovak-junior-2026.html' | relative_url }}">Blog article</a>
     </section>
