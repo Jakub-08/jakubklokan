@@ -167,7 +167,7 @@ scripts:
               </p>
               <p>
                 <strong>Největší úspěchy:</strong> Medaile z evropského okruhu,
-                šest medailí z MČR
+                sedm medailí z MČR
               </p>
               <p>
                 <strong>Tréninky / turnaje ročně:</strong> cca 320 tréninků, 30+

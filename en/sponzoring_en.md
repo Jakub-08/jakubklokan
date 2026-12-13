@@ -246,7 +246,7 @@ Badminton profile
 
 <p>
 <strong>Biggest achievements:</strong> Medals from Badminton Europe Circuit
-tournaments, six medals from Czech Championships
+tournaments, seven medals from Czech Championships
 </p>
 
 

@@ -173,9 +173,9 @@ scripts:
             height="250"
           />
         </picture>
-        <span class="medals-number counter" data-target="33">33+</span>
+        <span class="medals-number counter" data-target="40">40+</span>
       </div>
-      <span class="medals-description">Národní medaile</span>
+      <span class="medals-description">Celostátní medaile</span>
     </div>
 
     <div class="medals-one-type">
