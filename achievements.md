@@ -24,6 +24,16 @@ scripts:
   <div class="grid-achievements container">
 
     <section class="achievements-card reveal">
+      <img class="achievements-image" src="blog/images/tournaments/MČR-U19-Dobruška-3.jpg" alt="Jakub Klokan – bronzová medaile z MČR U19" fetchpriority="high" />
+      <h2>BYD MČR U19 2026</h2>
+      <p>Bronzová medaile ve&nbsp;dvouhře na&nbsp;posledním juniorském Mistrovství&nbsp;České&nbsp;republiky&nbsp;U19.</p>
+
+      <a href="https://www.instagram.com/p/DhAvaOLAFmm/?img_index=1" target="_blank" rel="noopener noreferrer">Článek na Instagramu</a>
+      <div class="achievements-card-space-link"></div>
+      <a href="{{ '/2026/12/16/mistrovsti-cr-u19-2026.html' | relative_url }}">Článek na blogu</a>
+    </section>
+
+    <section class="achievements-card reveal">
       <img class="achievements-image" src="/images/achievements/Slovak_Junior_2026.jpeg" alt="Jakub Klokan – dvojnásobné čtvrtfinále na turnaji evropského okruhu" fetchpriority="high" />
       <h2>Slovak Junior U19</h2>
       <p>Vybojoval jsem dvě&nbsp;čtvrtfinále na&nbsp;turnaji evropského okruhu&nbsp;-&nbsp;můj&nbsp;nejlepší výsledek.</p>

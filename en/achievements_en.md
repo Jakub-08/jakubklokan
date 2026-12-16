@@ -27,6 +27,16 @@ scripts:
   <div class="grid-achievements container">
 
     <section class="achievements-card reveal">
+      <img class="achievements-image" src="blog/images/tournaments/MČR-U19-Dobruška-3.jpg" alt="Jakub Klokan – bronze medal at the Czech U19 National Championships" fetchpriority="high" />
+      <h2>Czech U19 National Championships 2026</h2>
+      <p>Bronze medal in men's singles at my final junior Czech National Championships (U19).</p>
+
+      <a href="https://www.instagram.com/p/DhAvaOLAFmm/?img_index=1" target="_blank" rel="noopener noreferrer">Article on Instagram</a>
+      <div class="achievements-card-space-link"></div>
+      <a href="{{ '/2026/12/16/mistrovsti-cr-u19-2026.html' | relative_url }}">Article on the blog</a>
+    </section>
+
+    <section class="achievements-card reveal">
       <img class="achievements-image" src="/images/achievements/Slovak_Junior_2026.jpeg" alt="Jakub Klokan – two quarterfinal finishes at a Badminton Europe Circuit tournament" fetchpriority="high" />
       <h2>Slovak Junior U19</h2>
       <p>I reached two&nbsp;quarterfinals at&nbsp;a&nbsp;Badminton Europe Circuit tournament – my&nbsp;best international result.</p>
