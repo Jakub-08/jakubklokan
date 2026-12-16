@@ -27,7 +27,7 @@ scripts:
   <div class="grid-achievements container">
 
     <section class="achievements-card reveal">
-      <img class="achievements-image" src="blog/images/tournaments/MČR-U19-Dobruška-3.jpg" alt="Jakub Klokan – bronze medal at the Czech U19 National Championships" fetchpriority="high" />
+      <img class="achievements-image" src="blog/images/tournaments/MČR-U19-Dobruška-3.jpg" style="object-position: top;" alt="Jakub Klokan – bronze medal at the Czech U19 National Championships" fetchpriority="high" />
       <h2>Czech U19 National Championships 2026</h2>
       <p>Bronze medal in men's singles at my final junior Czech National Championships (U19).</p>
 

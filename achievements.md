@@ -24,7 +24,7 @@ scripts:
   <div class="grid-achievements container">
 
     <section class="achievements-card reveal">
-      <img class="achievements-image" src="blog/images/tournaments/MČR-U19-Dobruška-3.jpg" alt="Jakub Klokan – bronzová medaile z MČR U19" fetchpriority="high" />
+      <img class="achievements-image" src="blog/images/tournaments/MČR-U19-Dobruška-3.jpg" style="object-position: top;" alt="Jakub Klokan – bronzová medaile z MČR U19" fetchpriority="high" />
       <h2>BYD MČR U19 2026</h2>
       <p>Bronzová medaile ve&nbsp;dvouhře na&nbsp;posledním juniorském Mistrovství&nbsp;České&nbsp;republiky&nbsp;U19.</p>
 
