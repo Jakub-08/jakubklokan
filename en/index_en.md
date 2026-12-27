@@ -1,8 +1,8 @@
 ---
 layout: default
 lang: en
-title: Jakub Klokan | Czech Badminton Playes
-description: Jakub Klokan is a Czech badminton player focused on elite training, international tournaments, and long-term athletic development.
+title: Jakub Klokan | Czech Badminton Player
+description: Jakub Klokan is a badminton player from Most, Czech Republic, competing in national and international tournaments and working towards his long-term goal of qualifying for the 2032 Olympic Games.
 permalink: /en/
 
 scripts:
@@ -43,7 +43,7 @@ scripts:
       <div class="section-divider-1">
         <span></span>
       </div>
-      <h2>Elite Badminton&nbsp;•&nbsp;International Competition</h2>
+      <h2>Badminton&nbsp;•&nbsp;International Competition</h2>
       <p>
        I am a&nbsp;Czech badminton player competing in national and international tournaments, with the dream of qualifying for the 2032&nbsp;Olympic&nbsp;Games.
       </p>
@@ -118,13 +118,13 @@ scripts:
     <div class="about-me-text homepage">
       <h2>Badminton Career</h2>
       <p>
-        I am a&nbsp;Czech U19 badminton player focused on long-term athletic development, competing in national GPA and GPB tournaments while gaining experience at&nbsp;international events across Europe and Asia.
+        I am a&nbsp;Czech badminton player focused on long-term athletic development and international competition. After several years competing in the junior categories, I am now transitioning into senior badminton and preparing for my first full season in the adult category in 2027.
       </p>
       <p>
-        I represent badmitnon club Super&nbsp;Stars&nbsp;Most and regularly compete in&nbsp;both junior and senior tournaments, challenging myself against some of&nbsp;the strongest players in my age category.
+        I represent the Super&nbsp;Stars&nbsp;Most badminton club and compete in national and international tournaments, building experience against players from different countries and at different levels of competition.
       </p>
       <p>
-        My goal is&nbsp;to&nbsp;steadily progress towards the highest international level and consistently perform in junior and future senior competitions, with the ultimate dream of competing at the 2032&nbsp;Olympic&nbsp;Games.
+        My ambition is to keep improving, establish myself in senior badminton, and gradually progress towards the highest international level. My ultimate dream is to qualify for the 2032&nbsp;Olympic&nbsp;Games.
       </p>
     </div>
     
@@ -158,7 +158,7 @@ scripts:
         </picture>
         <span class="medals-number counter" data-target="15">15+</span>
       </div>
-      <span class="medals-description">International Medals</span>
+      <span class="medals-description">	International Tournament Medals</span>
     </div>
     <div class="medals-one-type">
       <div class="medals-image">
@@ -175,7 +175,7 @@ scripts:
         </picture>
         <span class="medals-number counter" data-target="40">40+</span>
       </div>
-      <span class="medals-description">National Medals</span>
+      <span class="medals-description">National Tournament Medals</span>
     </div>
 
     <div class="medals-one-type">
@@ -298,19 +298,19 @@ scripts:
       <h2>Sponsorship & Partnerships</h2>
 
       <p>
-        I&nbsp;am a&nbsp;Czech U19 badminton player focused on international competition and long-term athletic development. I&nbsp;regularly compete in national and international tournaments across Europe, gaining valuable experience against world-class opponents.
+        I am a&nbsp;Czech badminton player from Most, focused on international competition and long-term athletic development. I regularly compete in national and international tournaments, representing the Czech Republic and gaining valuable experience on the international circuit.
       </p>
 
       <p>
-        Competing at this level requires significant financial and organisational support. I&nbsp;collaborate with partners who help fund my training, travel, and tournament participation. In return, I&nbsp;offer brand visibility through elite sport, tournament exposure, and promotion on this website and my social media channels.
+        Competing at this level requires significant financial and organisational support. I collaborate with partners who help fund my training, travel, and tournament participation. In return, I offer brand visibility through tournament exposure, this website, and my social media channels.
       </p>
 
       <p>
-        If you are interested in supporting elite junior badminton or building a&nbsp;long-term partnership, I&nbsp;would be delighted to hear from you.
+        If you are interested in supporting my development in senior badminton and becoming part of my sporting journey, I would be delighted to hear from you.
       </p>
 
       <a href="/sponzoring.html" class="button button--primary button--small">
-        Become a Partner
+        Support My Journey
       </a>
 
     </div>

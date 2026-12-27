@@ -118,13 +118,20 @@ scripts:
     <div class="about-me-text homepage">
       <h2>Badmintonová kariéra</h2>
       <p>
-        Jsem český badmintonový hráč kategorie U19. Zaměřuji se&nbsp;na&nbsp;dlouhodobý sportovní rozvoj, účast na&nbsp;národních soutěžích GPA a&nbsp;GPB a&nbsp;sbírání zkušeností z&nbsp;mezinárodních turnajů po&nbsp;Evropě i&nbsp;Asii.
+        Jsem badmintonista z&nbsp;Mostu a&nbsp;člen klubu Super Stars Most.
+        Badmintonu se&nbsp;věnuji na&nbsp;vrcholové úrovni a&nbsp;pravidelně
+        nastupuji na&nbsp;domácích i&nbsp;mezinárodních turnajích pod českou vlajkou.
       </p>
       <p>
-        Reprezentuji klub Super Stars Most a&nbsp;pravidelně se&nbsp;účastním juniorských a&nbsp;seniorních turnajů, kde porovnávám svou výkonnost s&nbsp;nejlepšími hráči své&nbsp;kategorie.
+        Po&nbsp;několika sezónách v&nbsp;juniorských kategoriích mě v&nbsp;roce
+        2027 čeká první kompletní sezóna mezi dospělými. Navazuji na&nbsp;zkušenosti
+        z&nbsp;juniorského badmintonu a&nbsp;postupně se&nbsp;zaměřuji na&nbsp;prosazení
+        v&nbsp;mezinárodní dospělé konkurenci.
       </p>
       <p>
-        Cílem je&nbsp;postupný přechod na&nbsp;vrcholovou mezinárodní úroveň a&nbsp;stabilní výkony v&nbsp;juniorských i&nbsp;budoucích seniorských soutěžích. S&nbsp;pozdějším startem na&nbsp;Olympijských hrách 2032.
+        Mým cílem je&nbsp;dlouhodobý výkonnostní růst, postupné prosazení
+        na&nbsp;mezinárodní scéně a&nbsp;budování kariéry s&nbsp;dlouhodobou
+        vizí účasti na&nbsp;Olympijských hrách 2032.
       </p>
     </div>
     
@@ -300,26 +307,34 @@ scripts:
   <div class="container about-me-container">
 
     <div class="about-me-text homepage">
-      <h2>Sponzoring & spolupráce</h2>
+      <h2>Sponzoring &amp; spolupráce</h2>
 
       <p>
-        Jsem český badmintonový hráč kategorie U19 zaměřený na&nbsp;mezinárodní turnaje a&nbsp;dlouhodobý sportovní rozvoj. 
-        V&nbsp;rámci své kariéry pravidelně startuji na&nbsp;národních i&nbsp;mezinárodních soutěžích v&nbsp;Evropě a&nbsp;sbírám zkušenosti proti hráčům světové úrovně.
+        Jsem badmintonista z&nbsp;Mostu, který se&nbsp;věnuje vrcholovému
+        badmintonu a&nbsp;pravidelně nastupuje na&nbsp;národních
+        i&nbsp;mezinárodních turnajích pod českou vlajkou. V&nbsp;roce 2027
+        mě čeká první kompletní sezóna v&nbsp;dospělé kategorii, ve&nbsp;které
+        chci navázat na&nbsp;předchozí sportovní výsledky a&nbsp;dále rozvíjet
+        svou mezinárodní kariéru.
       </p>
 
       <p>
-        Sport na této úrovni je finančně i&nbsp;organizačně náročný, a&nbsp;proto spolupracuji s&nbsp;partnery, kteří mi pomáhají s&nbsp;přípravou, cestováním a&nbsp;účastí na&nbsp;turnajích. 
-        Na&nbsp;oplátku nabízím reprezentaci značky v&nbsp;prostředí vrcholového sportu, viditelnost na&nbsp;turnajích a&nbsp;prezentaci na&nbsp;tomto webu.
+        Sport na&nbsp;této úrovni je&nbsp;finančně i&nbsp;organizačně náročný,
+        a&nbsp;proto spolupracuji s&nbsp;partnery, kteří mi pomáhají
+        s&nbsp;přípravou, cestováním a&nbsp;účastí na&nbsp;turnajích.
+        Na&nbsp;oplátku nabízím reprezentaci značky v&nbsp;prostředí
+        vrcholového sportu, viditelnost na&nbsp;turnajích a&nbsp;prezentaci
+        na&nbsp;tomto webu.
       </p>
 
       <p>
-        Pokud hledáte spolupráci v&nbsp;oblasti sportu, juniorského vrcholového badmintonu nebo dlouhodobého partnerství, rád se&nbsp;s&nbsp;vámi spojím.
+        Pokud hledáte spolupráci v&nbsp;oblasti sportu nebo dlouhodobého
+        partnerství s&nbsp;ambiciózním sportovcem, rád se&nbsp;s&nbsp;vámi spojím.
       </p>
 
       <a href="/sponzoring.html" class="button button--primary button--small">
         Spolupráce
       </a>
-
     </div>
 
     <div class="about-me-photo">

@@ -34,12 +34,12 @@ scripts:
         <span></span>
       </div>
       <h2 class="h2-about-me">
-        Podpořte mladého mezinárodního badmintonistu a&nbsp;získejte viditelnost
-        na&nbsp;turnajích i&nbsp;online
+        Podpořte badmintonistu z&nbsp;Mostu na&nbsp;cestě
+        k&nbsp;mezinárodní dospělé kariéře
       </h2>
-      <a href="#kontakt" class="button button--primary button--large"
-        >Domluvit spolupráci</a
-      >
+      <a href="#kontakt" class="button button--primary button--large">
+        Kontaktovat
+      </a>
     </div>
 
   </section>
@@ -54,8 +54,11 @@ scripts:
           </div>
 
           <p>
-            Spolupráce se&nbsp;mnou přináší reálnou viditelnost vaší značky
-            na&nbsp; turnajích, sociálních sítích a&nbsp;webu.
+            Jako badmintonista z&nbsp;Mostu pravidelně nastupuji
+            na&nbsp;domácích i&nbsp;mezinárodních turnajích pod českou vlajkou.
+            Spolupráce se&nbsp;mnou nabízí možnost prezentace vaší značky
+            v&nbsp;prostředí sportu, na&nbsp;turnajích, sociálních sítích
+            i&nbsp;na&nbsp;webu.
           </p>
 
           <h3 class="sponzoring-h3">Co můžete získat:</h3>
@@ -163,15 +166,19 @@ scripts:
               <p><strong>Jméno:</strong> Jakub Klokan</p>
               <p><strong>Věk:</strong> 18 let</p>
               <p>
-                <strong>Úroveň:</strong> Mezinárodní vrcholový badmintonista
+                <strong>Klub:</strong> Super Stars Most
               </p>
               <p>
-                <strong>Největší úspěchy:</strong> Medaile z evropského okruhu,
-                sedm medailí z MČR
+                <strong>Sportovní zaměření:</strong> Mezinárodní badminton
+              </p>
+              <p><strong>Kategorie:</strong> Dospělí (první kompletní sezóna 2027)</p>
+              <p>
+                <strong>Největší úspěchy:</strong> Medaile z mezinárodních
+                juniorských turnajů a Mistrovství České republiky
               </p>
               <p>
-                <strong>Tréninky / turnaje ročně:</strong> cca 320 tréninků, 30+
-                turnajů
+                <strong>Tréninky / turnaje ročně:</strong> cca 320 tréninků,
+                30+ turnajů
               </p>
             </div>
           </div>

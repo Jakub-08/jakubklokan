@@ -1,8 +1,8 @@
 ---
 layout: default
 lang: en
-title: Sponsoring | Jakub Klokan – Badminton partnerships
-description: Sponsoring and partnership opportunities with Czech badminton player Jakub Klokan. Brand visibility at international tournaments, on social media and through sports projects.
+title: Sponsorship | Jakub Klokan – Badminton Partnerships
+description: Support Jakub Klokan, a badminton player from Most, Czech Republic, as he begins his first full senior season in 2027. Explore sponsorship and partnership opportunities.
 
 scripts:
   - /assets/js/dark-mode.js
@@ -37,21 +37,19 @@ class="sponzoring-hero-image"
 
 <div class="container sponzoring-hero-text">
 
-<h1>Sponsoring & cooperation</h1>
+<h1>Sponsorship & Partnerships</h1>
 
 <div class="section-divider-1">
-<span></span>
+  <span></span>
 </div>
 
-
 <h2 class="h2-about-me">
-Support a young international badminton player and gain visibility at
-tournaments and online
+  Support a badminton player from Most on his journey into senior
+  international competition
 </h2>
 
-
 <a href="#kontakt" class="button button--primary button--large">
-Arrange cooperation
+  Get in Touch
 </a>
 
 
@@ -82,8 +80,10 @@ Sponsoring offer
 
 
 <p>
-Cooperation with me brings real visibility for your brand at tournaments,
-on social media and on my website.
+  I am a badminton player from Most, Czech Republic, regularly competing
+  in national and international tournaments. In 2027, I am entering my
+  first full season in the senior category after several years of
+  competing in junior badminton.
 </p>
 
 
@@ -228,33 +228,36 @@ Badminton profile
 
 <div class="about-me-text">
 
+  <p>
+    <strong>Name:</strong> Jakub Klokan
+  </p>
 
-<p>
-<strong>Name:</strong> Jakub Klokan
-</p>
+  <p>
+    <strong>Age:</strong> 18 years old
+  </p>
 
+  <p>
+    <strong>Club:</strong> Super Stars Most
+  </p>
 
-<p>
-<strong>Age:</strong> 18 years old
-</p>
+  <p>
+    <strong>Category:</strong> Senior (first full season in 2027)
+  </p>
 
+  <p>
+    <strong>International experience:</strong> Regular participation
+    in international tournaments
+  </p>
 
-<p>
-<strong>Level:</strong> International elite badminton player
-</p>
+  <p>
+    <strong>Career highlights:</strong> International junior tournament
+    medals and medals from Czech Championships
+  </p>
 
-
-<p>
-<strong>Biggest achievements:</strong> Medals from Badminton Europe Circuit
-tournaments, seven medals from Czech Championships
-</p>
-
-
-<p>
-<strong>Training / tournaments per year:</strong> approximately 320 training
-sessions, 30+ tournaments
-</p>
-
+  <p>
+    <strong>Annual training and competition:</strong> Approximately
+    320 training sessions and 30+ tournaments
+  </p>
 
 </div>
 
@@ -299,10 +302,12 @@ My sponsors
 
 
 <p>
-I would like to thank my sponsors for supporting my sporting career.<br />
+  I would like to thank all my sponsors and partners for their support
+  throughout my badminton career.<br />
 
-They help me finance participation in international tournaments and provide
-equipment, allowing me to achieve my goals and results.
+  Their contributions help cover the costs of international tournaments,
+  training and sports equipment, making it possible for me to continue
+  developing and pursuing my sporting goals.
 </p>
 
 
@@ -577,8 +582,8 @@ Contact me
 
 
 <p>
-For more information, cooperation offers or questions, feel free to contact
-me:
+  If you are interested in supporting my badminton career or would like
+  to discuss a potential partnership, feel free to contact me:
 </p>
 
 
