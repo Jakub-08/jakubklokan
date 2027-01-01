@@ -2,14 +2,14 @@
 
 const sponsors = [
   {
-    src: "/images/sponzoring/Super_Stars_Most.png",
-    name: "Super Stars Most",
-    url: "https://superstars-most.net/"
-  },
-  {
     src: "/images/sponzoring/SVG/Brick_house.svg",
     name: "Brick House",
     url: "https://www.brickhouse.cz/"
+  },
+  {
+    src: "/images/sponzoring/Super_Stars_Most.png",
+    name: "Super Stars Most",
+    url: "https://superstars-most.net/"
   },
   {
     src: "/images/sponzoring/SVG/Helen_Doron.svg",
