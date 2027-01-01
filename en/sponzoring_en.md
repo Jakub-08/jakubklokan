@@ -333,6 +333,16 @@ My sponsors
 
 <div class="grid grid--3 grid-sponsors-logos-now">
 
+<div class="dark-bg">
+  <a href="https://centrumsily.cz/" target="_blank">
+    <img
+      class="logo"
+      src="/images/sponzoring/Centrum-síly-a-regenerace.png"
+      alt="Centrum síly a regenerace – sponzor of Jakub Klokan badminton"
+    />
+  </a>
+</div>
+
 
 <div class="light-bg">
 
@@ -348,23 +358,15 @@ alt="Výšky lanem s.r.o. – sponsor of Jakub Klokan badminton"
 
 </div>
 
-
-
 <div class="dark-bg">
-
-<a href="https://www.peytonlegal.cz" target="_blank">
-
-<img
-class="logo"
-src="/images/homepage/Peyton-legal.png"
-alt="Peyton Legal – partner of Jakub Klokan badminton"
-/>
-
-</a>
-
+  <a href="https://www.hotelpohadka.cz" target="_blank">
+    <img
+      class="logo"
+      src="/images/sponzoring/Hotel_Pohádka.png"
+      alt="Hotel Pohádka – partner of Jakub Klokan badminton"
+    />
+  </a>
 </div>
-
-
 
 <div class="light-bg">
 
@@ -379,36 +381,6 @@ alt="BrickHouse – partner of Jakub Klokan badminton"
 </a>
 
 </div>
-
-
-
-<div class="dark-bg">
-
-<img
-class="logo"
-src="/images/homepage/Ronin-Advisors.jpg"
-alt="Ronin Advisors – sponsor of Jakub Klokan badminton"
-/>
-
-</div>
-
-
-
-<div class="light-bg">
-
-<a href="https://kvechtru.cz/en/" target="_blank">
-
-<img
-class="logo"
-src="/images/sponzoring/K_Vechtru.png"
-alt="K Vechtru Flow s.r.o. – partner of Jakub Klokan badminton"
-/>
-
-</a>
-
-</div>
-
-
 
 <div class="dark-bg">
 
@@ -444,6 +416,45 @@ alt="Helen Doron – sponsor of Jakub Klokan badminton"
 
 
 <div class="grid grid--3 grid-sponsors-logos-previous">
+
+<div class="dark-bg">
+
+<a href="https://www.peytonlegal.cz" target="_blank">
+
+<img
+class="logo"
+src="/images/homepage/Peyton-legal.png"
+alt="Peyton Legal – former partner of Jakub Klokan badminton"
+/>
+
+</a>
+
+</div>
+
+
+<div class="light-bg">
+
+<a href="https://kvechtru.cz/en/" target="_blank">
+
+<img
+class="logo"
+src="/images/sponzoring/K_Vechtru.png"
+alt="K Vechtru Flow s.r.o. – former partner of Jakub Klokan badminton"
+/>
+
+</a>
+
+</div>
+
+<div class="dark-bg">
+
+<img
+class="logo"
+src="/images/homepage/Ronin-Advisors.jpg"
+alt="Ronin Advisors – former sponsor of Jakub Klokan badminton"
+/>
+
+</div>
 
 
 <div class="light-bg-sm">

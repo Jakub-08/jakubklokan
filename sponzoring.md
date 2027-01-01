@@ -253,24 +253,6 @@ scripts:
               </div>
 
               <div class="dark-bg">
-                <img
-                  class="logo"
-                  src="/images/homepage/Ronin-Advisors.jpg"
-                  alt="Ronin Advisors – sponzor Jakuba Klokana badminton"
-                />
-              </div>
-
-              <div class="light-bg">
-                <a href="https://kvechtru.cz/en/" target="_blank">
-                  <img
-                    class="logo"
-                    src="/images/sponzoring/K_Vechtru.png"
-                    alt="K Vechtru Flow s.r.o. – partner Jakuba Klokana badminton"
-                  />
-                </a>
-              </div>
-
-              <div class="dark-bg">
                 <a href="https://helendoron.cz/" target="_blank">
                   <img
                     class="logo"
@@ -291,7 +273,7 @@ scripts:
 
             <div class="grid grid--3 grid-sponsors-logos-previous">
 
-            <div class="dark-bg-sm">
+              <div class="dark-bg-sm">
                 <a href="https://www.peytonlegal.cz" target="_blank">
                   <img
                     class="logo"
@@ -301,6 +283,24 @@ scripts:
                     width="70"
                   />
                 </a>
+              </div>
+
+              <div class="light-bg">
+                <a href="https://kvechtru.cz/en/" target="_blank">
+                  <img
+                    class="logo"
+                    src="/images/sponzoring/K_Vechtru.png"
+                    alt="K Vechtru Flow s.r.o. – partner Jakuba Klokana badminton"
+                  />
+                </a>
+              </div>
+
+              <div class="dark-bg">
+                <img
+                  class="logo"
+                  src="/images/homepage/Ronin-Advisors.jpg"
+                  alt="Ronin Advisors – sponzor Jakuba Klokana badminton"
+                />
               </div>
 
               <div class="light-bg-sm">
