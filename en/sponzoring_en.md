@@ -427,7 +427,7 @@ alt="Helen Doron – sponsor of Jakub Klokan badminton"
 
 <div class="grid grid--3 grid-sponsors-logos-previous">
 
-<div class="dark-bg">
+<div class="dark-bg-sm">
 
 <a href="https://www.peytonlegal.cz" target="_blank">
 
@@ -442,7 +442,7 @@ alt="Peyton Legal – former partner of Jakub Klokan badminton"
 </div>
 
 
-<div class="light-bg">
+<div class="light-bg-sm">
 
 <a href="https://kvechtru.cz/en/" target="_blank">
 
@@ -456,7 +456,7 @@ alt="K Vechtru Flow s.r.o. – former partner of Jakub Klokan badminton"
 
 </div>
 
-<div class="dark-bg">
+<div class="dark-bg-sm">
 
 <img
 class="logo"

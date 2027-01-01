@@ -296,7 +296,7 @@ scripts:
                 </a>
               </div>
 
-              <div class="light-bg">
+              <div class="light-bg-sm">
                 <a href="https://kvechtru.cz/en/" target="_blank">
                   <img
                     class="logo"
@@ -306,7 +306,7 @@ scripts:
                 </a>
               </div>
 
-              <div class="dark-bg">
+              <div class="dark-bg-sm">
                 <img
                   class="logo"
                   src="/images/homepage/Ronin-Advisors.jpg"
