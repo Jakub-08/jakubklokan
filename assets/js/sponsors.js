@@ -25,6 +25,11 @@ const sponsors = [
     src: "/images/sponzoring/SVG/Výšky_Lanem_white.svg",
     name: "Výšky Lanem",
     url: "https://vyskylanemkv.cz/"
+  },
+  {
+    src: "/images/sponzoring/Super_Stars_Most.png",
+    name: "Super Stars Most",
+    url: "https://superstars-most.net/"
   }
 ];
 
