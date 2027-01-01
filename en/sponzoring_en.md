@@ -333,6 +333,16 @@ My sponsors
 
 <div class="grid grid--3 grid-sponsors-logos-now">
 
+<div class="light-bg">
+  <a href="https://superstars-most.net/" target="_blank" rel="noopener noreferrer">
+    <img
+      class="logo"
+      src="/images/sponzoring/SuperStarsMost-trans.png"
+      alt="Super Stars Most – badminton club supporting Jakub Klokan"
+    />
+  </a>
+</div>
+
 <div class="dark-bg">
   <a href="https://centrumsily.cz/" target="_blank">
     <img
