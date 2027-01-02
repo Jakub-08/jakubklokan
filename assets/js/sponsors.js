@@ -12,14 +12,14 @@ const sponsors = [
     url: "https://superstars-most.net/"
   },
   {
-    src: "/images/sponzoring/SVG/Helen_Doron.svg",
-    name: "Helen Doron English",
-    url: "https://helendoron.cz/"
-  },
-  {
     src: "/images/sponzoring/Centrum-síly-a-regenerace.png",
     name: "Centrum síly a regenerace",
     url: "https://centrumsily.cz/"
+  },
+  {
+    src: "/images/sponzoring/SVG/Helen_Doron.svg",
+    name: "Helen Doron English",
+    url: "https://helendoron.cz/"
   },
   {
     src: "/images/sponzoring/SVG/Hotel_Pohádka.svg",
